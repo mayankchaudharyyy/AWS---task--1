@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lumina Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="logo">Lumina</div>
+  <ul class="nav-links">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#stats">About</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger">☰</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="tag">Creative Studio</p>
+  <h1>We craft <em>digital</em> experiences that matter</h1>
+  <p class="sub">A small team obsessed with design, code, and making the web feel alive again.</p>
+  <div class="cta-row">
+    <button class="btn btn-primary" onclick="smoothScroll('#work')">View Work</button>
+    <button class="btn btn-outline" onclick="smoothScroll('#contact')">Let's Talk</button>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="work">
+  <p class="section-label">What we do</p>
+  <div class="grid">
+    <div class="card"><div class="card-icon">✦</div><h3>Brand Identity</h3><p>Logos, palettes, and systems built to last across every touchpoint.</p></div>
+    <div class="card"><div class="card-icon">◈</div><h3>Web Design</h3><p>Pixel-perfect layouts that convert — and actually feel good to use.</p></div>
+    <div class="card"><div class="card-icon">◎</div><h3>Motion</h3><p>Subtle animations and interactions that breathe life into products.</p></div>
+    <div class="card"><div class="card-icon">⬡</div><h3>Development</h3><p>Clean, semantic code with obsessive attention to performance.</p></div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="stat"><span class="count" data-target="120">0</span><span>+</span><p>Projects Done</p></div>
+  <div class="stat"><span class="count" data-target="48">0</span><span>+</span><p>Happy Clients</p></div>
+  <div class="stat"><span class="count" data-target="6">0</span><span></span><p>Years of Experience</p></div>
+  <div class="stat"><span class="count" data-target="12">0</span><span></span><p>Awards Won</p></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials">
+  <p class="section-label">What clients say</p>
+  <div class="testimonial-grid">
+    <div class="testimonial">
+      <p class="quote">"Lumina transformed our brand entirely. The attention to detail is unmatched."</p>
+      <div class="author">— Sarah K., CEO at Arcflow</div>
+    </div>
+    <div class="testimonial">
+      <p class="quote">"Our new website loads fast, looks stunning, and actually converts visitors."</p>
+      <div class="author">— James R., Founder of Nestly</div>
+    </div>
+    <div class="testimonial">
+      <p class="quote">"Working with Lumina felt like having a world-class design partner by our side."</p>
+      <div class="author">— Priya M., Head of Product at Vortex</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Start a project</h2>
+  <p>We'd love to hear what you're building.</p>
+  <input type="text" placeholder="Your name" id="name"/>
+  <input type="email" placeholder="Your email" id="email"/>
+  <textarea placeholder="Tell us about your project…" id="msg"></textarea>
+  <button class="btn btn-primary" onclick="send()">Send Message</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-links">
+    <a href="#">Twitter</a>
+    <a href="#">Dribbble</a>
+    <a href="#">GitHub</a>
+    <a href="#">LinkedIn</a>
+  </div>
+  <p>© 2026 Lumina Studio · Crafted with care</p>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" onclick="smoothScroll('#navbar')">↑</button>
+
+<!-- TOAST -->
+<div class="toast" id="toast">Message sent ✓</div>
+
+<script src="script.js"></script>
+</body>
+</html>
